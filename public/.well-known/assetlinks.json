@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.asrapa.music",
+      "sha256_cert_fingerprints": [
+        "01:55:A2:7A:83:03:B2:74:91:0C:FD:3D:5B:01:DC:5B:D2:74:A2:0B:DF:6B:CE:0D:C5:A0:BE:1A:80:5A:C6:94",
+        "E7:30:D2:79:33:FA:BA:A7:B7:B4:27:07:04:53:77:99:A3:BF:DB:BE:D9:B7:20:26:86:6A:16:4B:81:0C:2A:98",
+        "2A:C1:0D:75:B4:3B:6B:70:14:95:2C:47:2E:27:03:E9:27:12:BE:A5:B6:AE:09:74:55:FE:AB:BB:30:91:AA:7F"
+      ]
+    }
+  }
+]
