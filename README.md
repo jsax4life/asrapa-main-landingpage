@@ -1,21 +1,29 @@
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+# ASRAPA landing page
+
+Marketing site for [ASRAPA](https://asrapa.com) — Chad-focused music streaming. Built with TanStack Start, React, TypeScript, and Tailwind CSS.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requires Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+git clone https://github.com/Asrapa/asrapa-landing.git
+cd asrapa-landing
 npm i
 npm run dev
 ```
 
-## Built with
+The dev server runs at [http://localhost:8080](http://localhost:8080).
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Scripts
+
+| Command        | Description              |
+| -------------- | ------------------------ |
+| `npm run dev`  | Start Vite dev server    |
+| `npm run build`| Production build (Nitro) |
+| `npm run preview` | Preview production build |
+| `npm run lint` | ESLint                   |
+
+## Deploy
+
+Production builds target Cloudflare Workers via Nitro (`cloudflare-module` preset). See `npm run build` output for deploy hints.
