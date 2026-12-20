@@ -5,6 +5,7 @@ import { formatDuration } from "@/lib/landing-spotlight";
 import type { SharedSong } from "@/lib/shared-content";
 import { shareCopy } from "./share-copy";
 import { AppButton, Cover, ShareLayout } from "./ShareLayout";
+import { ShareButton } from "./ShareButton";
 import { useExcerpt } from "./use-excerpt";
 
 export function SongSharePage({ song }: { song: SharedSong }) {
@@ -68,6 +69,7 @@ function Song({ song }: { song: SharedSong }) {
             </>
           ) : null}
           <AppButton />
+          <ShareButton title={song.artist ? `${song.title} · ${song.artist}` : song.title} />
         </div>
       </div>
     </article>

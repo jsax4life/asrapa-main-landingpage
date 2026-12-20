@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import type { SharedCollection, SharedTrack } from "@/lib/shared-content";
 import { shareCopy, type ShareKind } from "./share-copy";
 import { AppButton, Cover, ShareLayout } from "./ShareLayout";
+import { ShareButton } from "./ShareButton";
 import { useExcerpt } from "./use-excerpt";
 
 type CollectionKind = Exclude<ShareKind, "song">;
@@ -56,8 +57,9 @@ function Collection({ kind, collection }: { kind: CollectionKind; collection: Sh
         {details.length > 0 ? (
           <p className="mt-2 text-sm text-muted-foreground tabular-nums">{details.join(" · ")}</p>
         ) : null}
-        <div className="mx-auto mt-6 max-w-sm md:mx-0">
+        <div className="mx-auto mt-6 grid max-w-sm gap-3 md:mx-0">
           <AppButton />
+          <ShareButton title={collection.title} />
         </div>
       </div>
 
