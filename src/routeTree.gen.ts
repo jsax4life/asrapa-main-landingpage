@@ -11,7 +11,9 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
+import { Route as DeleteAccountRouteImport } from './routes/delete-account'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SupprimerMonCompteRouteImport } from './routes/supprimer-mon-compte'
 import { Route as AlbumAlbumIdRouteImport } from './routes/album.$albumId'
 import { Route as ArtistArtistIdRouteImport } from './routes/artist.$artistId'
 import { Route as PlaylistPlaylistIdRouteImport } from './routes/playlist.$playlistId'
@@ -27,9 +29,19 @@ const ConfidentialiteRoute = ConfidentialiteRouteImport.update({
   path: '/confidentialite',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DeleteAccountRoute = DeleteAccountRouteImport.update({
+  id: '/delete-account',
+  path: '/delete-account',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PrivacyRoute = PrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SupprimerMonCompteRoute = SupprimerMonCompteRouteImport.update({
+  id: '/supprimer-mon-compte',
+  path: '/supprimer-mon-compte',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AlbumAlbumIdRoute = AlbumAlbumIdRouteImport.update({
@@ -56,7 +68,9 @@ const SongSongIdRoute = SongSongIdRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
+  '/delete-account': typeof DeleteAccountRoute
   '/privacy': typeof PrivacyRoute
+  '/supprimer-mon-compte': typeof SupprimerMonCompteRoute
   '/album/$albumId': typeof AlbumAlbumIdRoute
   '/artist/$artistId': typeof ArtistArtistIdRoute
   '/playlist/$playlistId': typeof PlaylistPlaylistIdRoute
@@ -65,7 +79,9 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
+  '/delete-account': typeof DeleteAccountRoute
   '/privacy': typeof PrivacyRoute
+  '/supprimer-mon-compte': typeof SupprimerMonCompteRoute
   '/album/$albumId': typeof AlbumAlbumIdRoute
   '/artist/$artistId': typeof ArtistArtistIdRoute
   '/playlist/$playlistId': typeof PlaylistPlaylistIdRoute
@@ -75,7 +91,9 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
+  '/delete-account': typeof DeleteAccountRoute
   '/privacy': typeof PrivacyRoute
+  '/supprimer-mon-compte': typeof SupprimerMonCompteRoute
   '/album/$albumId': typeof AlbumAlbumIdRoute
   '/artist/$artistId': typeof ArtistArtistIdRoute
   '/playlist/$playlistId': typeof PlaylistPlaylistIdRoute
@@ -86,7 +104,9 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/confidentialite'
+    | '/delete-account'
     | '/privacy'
+    | '/supprimer-mon-compte'
     | '/album/$albumId'
     | '/artist/$artistId'
     | '/playlist/$playlistId'
@@ -95,7 +115,9 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/confidentialite'
+    | '/delete-account'
     | '/privacy'
+    | '/supprimer-mon-compte'
     | '/album/$albumId'
     | '/artist/$artistId'
     | '/playlist/$playlistId'
@@ -104,7 +126,9 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/confidentialite'
+    | '/delete-account'
     | '/privacy'
+    | '/supprimer-mon-compte'
     | '/album/$albumId'
     | '/artist/$artistId'
     | '/playlist/$playlistId'
@@ -114,7 +138,9 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ConfidentialiteRoute: typeof ConfidentialiteRoute
+  DeleteAccountRoute: typeof DeleteAccountRoute
   PrivacyRoute: typeof PrivacyRoute
+  SupprimerMonCompteRoute: typeof SupprimerMonCompteRoute
   AlbumAlbumIdRoute: typeof AlbumAlbumIdRoute
   ArtistArtistIdRoute: typeof ArtistArtistIdRoute
   PlaylistPlaylistIdRoute: typeof PlaylistPlaylistIdRoute
@@ -137,11 +163,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ConfidentialiteRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/delete-account': {
+      id: '/delete-account'
+      path: '/delete-account'
+      fullPath: '/delete-account'
+      preLoaderRoute: typeof DeleteAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacy': {
       id: '/privacy'
       path: '/privacy'
       fullPath: '/privacy'
       preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/supprimer-mon-compte': {
+      id: '/supprimer-mon-compte'
+      path: '/supprimer-mon-compte'
+      fullPath: '/supprimer-mon-compte'
+      preLoaderRoute: typeof SupprimerMonCompteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/album/$albumId': {
@@ -178,7 +218,9 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ConfidentialiteRoute: ConfidentialiteRoute,
+  DeleteAccountRoute: DeleteAccountRoute,
   PrivacyRoute: PrivacyRoute,
+  SupprimerMonCompteRoute: SupprimerMonCompteRoute,
   AlbumAlbumIdRoute: AlbumAlbumIdRoute,
   ArtistArtistIdRoute: ArtistArtistIdRoute,
   PlaylistPlaylistIdRoute: PlaylistPlaylistIdRoute,
