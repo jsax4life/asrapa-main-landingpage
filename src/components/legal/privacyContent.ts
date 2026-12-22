@@ -1,7 +1,7 @@
 // Privacy policy text, French and English. Facts come from the company
 // registration (SATCHAPROD SARL U) and from what the AsraPa backend stores.
 
-export const PRIVACY_CONTACT = "debora@satchaprod.com";
+export const PRIVACY_CONTACT = "infos@asrapa.com";
 
 export type PrivacySection = {
   id: string;
