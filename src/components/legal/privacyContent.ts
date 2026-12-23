@@ -1,7 +1,7 @@
 // Privacy policy text, French and English. Facts come from the company
 // registration (SATCHAPROD SARL U) and from what the AsraPa backend stores.
 
-export const PRIVACY_CONTACT = "debora@satchaprod.com";
+export const PRIVACY_CONTACT = "infos@asrapa.com";
 
 export type PrivacySection = {
   id: string;
@@ -35,7 +35,7 @@ export const privacyFr: PrivacyContent = {
   homeLabel: "Retour à l'accueil",
   eyebrow: "Mentions légales",
   title: "Politique de confidentialité",
-  updated: "Dernière mise à jour : 27 octobre 2026",
+  updated: "Dernière mise à jour : 22 décembre 2026",
   intro:
     "Cette politique explique quelles données personnelles AsraPa collecte, pourquoi, avec qui elles sont partagées et comment vous pouvez les consulter ou les supprimer. Elle s'applique à l'application AsraPa (Android et iOS), au site asrapa.com et à l'espace artistes artists.asrapa.com.",
   contactLabel: "Contact données personnelles",
@@ -54,7 +54,9 @@ export const privacyFr: PrivacyContent = {
       items: [
         "Votre compte : nom d'utilisateur, adresse e-mail, numéro de téléphone, date de naissance, ville, photo de profil et mot de passe (enregistré sous forme chiffrée, jamais en clair).",
         "Si vous vous connectez avec Google ou Facebook : l'identifiant de ce compte et l'adresse e-mail associée. Si vous liez Instagram ou TikTok à votre profil : l'identifiant et le nom d'utilisateur de ce compte.",
-        "Votre utilisation : les titres écoutés et la date d'écoute, vos recherches récentes, playlists, mentions J'aime, téléchargements, Shorts publiés, commentaires, partages et sessions d'écoute en groupe.",
+        "Votre utilisation : les titres écoutés et la date d'écoute, vos recherches récentes, playlists, mentions J'aime, téléchargements, Shorts publiés, commentaires, partages, signalements et sessions d'écoute en groupe.",
+        "L'appareil photo, le micro et vos photos ou vidéos : seulement si vous filmez un Short, chantez en karaoké ou choisissez un fichier. AsraPa reçoit uniquement ce que vous décidez de publier.",
+        "Si vous acceptez les notifications : un identifiant de votre téléphone, pour vous les envoyer.",
         "Vos paiements : la formule choisie, le montant, la devise et le statut du paiement. Pour le mobile money, le numéro de téléphone utilisé et les références de l'opérateur. Les paiements par carte sont traités par Stripe : AsraPa ne voit pas et ne conserve pas votre numéro de carte.",
         "Vos préférences de notification (notifications, e-mails, offres).",
         "Pour les artistes : nom complet, nom de scène, e-mail, biographie, ville, pays, date de naissance, liens vers vos réseaux sociaux, ainsi que les contenus que vous envoyez (musique, pochettes, vidéos).",
@@ -69,7 +71,7 @@ export const privacyFr: PrivacyContent = {
         "Fournir le service : créer votre compte, vous permettre d'écouter, de publier et de retrouver vos contenus.",
         "Gérer les abonnements, les paiements et les forfaits des artistes.",
         "Établir les statistiques d'écoute et rémunérer les artistes.",
-        "Vous proposer des recommandations, comme les Découvertes de la semaine.",
+        "Vous proposer des recommandations, comme Mon mix ou Pour vous, d'après les titres que vous écoutez et aimez sur AsraPa.",
         "Vous envoyer des notifications et des e-mails, selon les préférences que vous avez choisies.",
         "Protéger le service contre la fraude et les abus.",
         "Respecter nos obligations légales, notamment comptables.",
@@ -90,9 +92,12 @@ export const privacyFr: PrivacyContent = {
         "Stripe : paiements par carte bancaire.",
         "SmobilPay et les opérateurs Airtel Money et Moov Money : paiements par mobile money.",
         "Mailgun : envoi des e-mails.",
+        "Google Firebase : envoi des notifications sur votre téléphone.",
         "Cloudinary : stockage de certaines images.",
         "Google, Facebook, Instagram et TikTok : uniquement si vous choisissez de vous connecter ou de lier votre compte avec eux.",
         "Les agents de paiement AsraPa : si un agent vous inscrit ou active votre abonnement, il voit les informations nécessaires à cette opération (nom, téléphone, formule).",
+        "Les revendeurs AsraPa : si vous achetez un code d'abonnement ou un pack de musique chez un revendeur, il voit les informations nécessaires à cette vente (nom, téléphone, formule ou titres achetés).",
+        "Les artistes : dans leur espace, ils voient des statistiques regroupées sur les écoutes de leurs titres (nombre d'écoutes et d'auditeurs, tranches d'âge, villes). Ces chiffres ne contiennent jamais votre nom, votre e-mail ni votre téléphone. Une tranche d'âge ou une ville n'est affichée qu'à partir de 3 auditeurs, pour qu'on ne puisse pas vous reconnaître.",
         "Les autorités : lorsque la loi nous y oblige.",
       ],
     },
@@ -116,8 +121,9 @@ export const privacyFr: PrivacyContent = {
       id: "suppression",
       title: "7. Supprimer votre compte",
       paragraphs: [
-        "Vous pouvez supprimer votre compte depuis les paramètres de l'application, en confirmant votre mot de passe. Votre compte est alors désactivé et votre adresse e-mail, votre numéro de téléphone et votre nom d'utilisateur sont remplacés par des valeurs anonymes.",
-        `Vous pouvez aussi demander la suppression de votre compte, ou l'effacement complet des autres données (photo, date de naissance, ville, historique d'écoute), en écrivant à ${PRIVACY_CONTACT} depuis l'adresse e-mail de votre compte. Nous répondons dans un délai de 30 jours.`,
+        "Vous pouvez supprimer votre compte d'auditeur vous-même, dans l'application (Paramètres, puis Supprimer le compte) ou sur asrapa.com/supprimer-mon-compte. Vous confirmez avec votre mot de passe ou un code reçu par e-mail.",
+        "Sont effacés : votre identité, votre photo, vos Shorts, vos commentaires, vos mentions J'aime, vos playlists, vos recherches et vos goûts. Sont gardés : les paiements, pour la comptabilité, et les écoutes sans votre nom, pour rémunérer les artistes. Un abonnement Google Play doit être arrêté dans Google Play.",
+        `Pour un compte d'artiste, ou si vous n'avez plus accès à votre e-mail, écrivez à ${PRIVACY_CONTACT}. Nous répondons dans un délai de 30 jours.`,
       ],
     },
     {
@@ -161,7 +167,7 @@ export const privacyEn: PrivacyContent = {
   homeLabel: "Back to home",
   eyebrow: "Legal",
   title: "Privacy Policy",
-  updated: "Last updated: October 27, 2026",
+  updated: "Last updated: December 22, 2026",
   intro:
     "This policy explains which personal data AsraPa collects, why, who it is shared with, and how you can access or delete it. It applies to the AsraPa app (Android and iOS), the asrapa.com website and the artists.asrapa.com artist portal.",
   contactLabel: "Personal data contact",
@@ -180,7 +186,9 @@ export const privacyEn: PrivacyContent = {
       items: [
         "Your account: username, email address, phone number, date of birth, city, profile photo and password (stored encrypted, never in plain text).",
         "If you sign in with Google or Facebook: the ID of that account and its email address. If you link Instagram or TikTok to your profile: the ID and username of that account.",
-        "Your use of the service: tracks played and when, recent searches, playlists, likes, downloads, Shorts you post, comments, shares and group listening sessions.",
+        "Your use of the service: tracks played and when, recent searches, playlists, likes, downloads, Shorts you post, comments, shares, reports and group listening sessions.",
+        "The camera, the microphone and your photos or videos: only if you film a Short, sing in karaoke or choose a file. AsraPa only receives what you decide to post.",
+        "If you accept notifications: an identifier for your phone, so that we can send them.",
         "Your payments: the plan chosen, the amount, the currency and the payment status. For mobile money, the phone number used and the operator's references. Card payments are processed by Stripe: AsraPa does not see or store your card number.",
         "Your notification preferences (notifications, emails, offers).",
         "For artists: full name, stage name, email, biography, city, country, date of birth, links to your social networks, and the content you upload (music, artwork, videos).",
@@ -195,7 +203,7 @@ export const privacyEn: PrivacyContent = {
         "To provide the service: create your account, let you listen, publish and find your content.",
         "To manage subscriptions, payments and artist plans.",
         "To produce listening statistics and pay artists.",
-        "To offer recommendations, such as Discover Weekly.",
+        "To offer recommendations, such as My mix or For you, based on the tracks you play and like on AsraPa.",
         "To send you notifications and emails, according to the preferences you chose.",
         "To protect the service against fraud and abuse.",
         "To meet our legal obligations, including accounting.",
@@ -216,9 +224,12 @@ export const privacyEn: PrivacyContent = {
         "Stripe: card payments.",
         "SmobilPay and the operators Airtel Money and Moov Money: mobile money payments.",
         "Mailgun: sending emails.",
+        "Google Firebase: sending notifications to your phone.",
         "Cloudinary: storage of some images.",
         "Google, Facebook, Instagram and TikTok: only if you choose to sign in or link your account with them.",
         "AsraPa payment agents: if an agent signs you up or activates your subscription, they see the information needed for that operation (name, phone, plan).",
+        "AsraPa resellers: if you buy a subscription code or a music pack from a reseller, they see the information needed for that sale (name, phone, plan or tracks bought).",
+        "Artists: in their space, they see grouped statistics about plays of their tracks (number of plays and listeners, age ranges, cities). These figures never include your name, email or phone number. An age range or a city is only shown from 3 listeners, so that you cannot be recognised.",
         "Authorities: when the law requires it.",
       ],
     },
@@ -242,8 +253,9 @@ export const privacyEn: PrivacyContent = {
       id: "deletion",
       title: "7. Deleting your account",
       paragraphs: [
-        "You can delete your account from the app settings by confirming your password. Your account is then deactivated, and your email address, phone number and username are replaced with anonymous values.",
-        `You can also request deletion of your account, or full erasure of your other data (photo, date of birth, city, listening history), by writing to ${PRIVACY_CONTACT} from your account's email address. We reply within 30 days.`,
+        "You can delete your listener account yourself, in the app (Settings, then Delete account) or at asrapa.com/delete-account. You confirm with your password or a code sent by email.",
+        "Erased: your identity, photo, Shorts, comments, likes, playlists, searches and tastes. Kept: payments, for accounting, and plays without your name, to pay the artists. A Google Play subscription must be cancelled in Google Play.",
+        `For an artist account, or if you no longer have access to your email, write to ${PRIVACY_CONTACT}. We reply within 30 days.`,
       ],
     },
     {
