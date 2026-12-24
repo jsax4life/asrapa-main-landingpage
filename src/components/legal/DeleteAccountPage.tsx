@@ -15,7 +15,7 @@ const content = {
       "Cette page est pour les auditeurs. La suppression est définitive : le compte ne pourra pas être récupéré. Vous pouvez aussi le faire dans l'application : Paramètres, puis Supprimer le compte.",
     erasedTitle: "Ce qui est effacé",
     erased:
-      "Votre nom, votre e-mail, votre téléphone, votre photo, votre ville, vos Shorts, vos commentaires, vos mentions J'aime, vos playlists et vos goûts.",
+      "Votre nom, votre e-mail, votre téléphone, votre photo, votre ville, vos Vibes, vos commentaires, vos mentions J'aime, vos playlists et vos goûts.",
     keptTitle: "Ce qui est gardé",
     kept: "Vos paiements, pour la comptabilité, et vos écoutes sans votre nom, pour payer les artistes.",
     playTitle: "Abonnement Google Play",
@@ -45,7 +45,7 @@ const content = {
       "This page is for listeners. Deletion is final: the account cannot be recovered. You can also do it in the app: Settings, then Delete account.",
     erasedTitle: "What is erased",
     erased:
-      "Your name, email, phone number, photo, city, Shorts, comments, likes, playlists and tastes.",
+      "Your name, email, phone number, photo, city, Vibes, comments, likes, playlists and tastes.",
     keptTitle: "What is kept",
     kept: "Your payments, for accounting, and your plays without your name, to pay the artists.",
     playTitle: "Google Play subscription",

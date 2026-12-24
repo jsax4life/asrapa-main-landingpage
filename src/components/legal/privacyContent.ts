@@ -54,8 +54,8 @@ export const privacyFr: PrivacyContent = {
       items: [
         "Votre compte : nom d'utilisateur, adresse e-mail, numéro de téléphone, date de naissance, ville, photo de profil et mot de passe (enregistré sous forme chiffrée, jamais en clair).",
         "Si vous vous connectez avec Google ou Facebook : l'identifiant de ce compte et l'adresse e-mail associée. Si vous liez Instagram ou TikTok à votre profil : l'identifiant et le nom d'utilisateur de ce compte.",
-        "Votre utilisation : les titres écoutés et la date d'écoute, vos recherches récentes, playlists, mentions J'aime, téléchargements, Shorts publiés, commentaires, partages, signalements et sessions d'écoute en groupe.",
-        "L'appareil photo, le micro et vos photos ou vidéos : seulement si vous filmez un Short, chantez en karaoké ou choisissez un fichier. AsraPa reçoit uniquement ce que vous décidez de publier.",
+        "Votre utilisation : les titres écoutés et la date d'écoute, vos recherches récentes, playlists, mentions J'aime, téléchargements, Vibes publiées, commentaires, partages, signalements et sessions d'écoute en groupe.",
+        "L'appareil photo, le micro et vos photos ou vidéos : seulement si vous filmez une Vibe, chantez en karaoké ou choisissez un fichier. AsraPa reçoit uniquement ce que vous décidez de publier.",
         "Si vous acceptez les notifications : un identifiant de votre téléphone, pour vous les envoyer.",
         "Vos paiements : la formule choisie, le montant, la devise et le statut du paiement. Pour le mobile money, le numéro de téléphone utilisé et les références de l'opérateur. Les paiements par carte sont traités par Stripe : AsraPa ne voit pas et ne conserve pas votre numéro de carte.",
         "Vos préférences de notification (notifications, e-mails, offres).",
@@ -122,7 +122,7 @@ export const privacyFr: PrivacyContent = {
       title: "7. Supprimer votre compte",
       paragraphs: [
         "Vous pouvez supprimer votre compte d'auditeur vous-même, dans l'application (Paramètres, puis Supprimer le compte) ou sur asrapa.com/supprimer-mon-compte. Vous confirmez avec votre mot de passe ou un code reçu par e-mail.",
-        "Sont effacés : votre identité, votre photo, vos Shorts, vos commentaires, vos mentions J'aime, vos playlists, vos recherches et vos goûts. Sont gardés : les paiements, pour la comptabilité, et les écoutes sans votre nom, pour rémunérer les artistes. Un abonnement Google Play doit être arrêté dans Google Play.",
+        "Sont effacés : votre identité, votre photo, vos Vibes, vos commentaires, vos mentions J'aime, vos playlists, vos recherches et vos goûts. Sont gardés : les paiements, pour la comptabilité, et les écoutes sans votre nom, pour rémunérer les artistes. Un abonnement Google Play doit être arrêté dans Google Play.",
         `Pour un compte d'artiste, ou si vous n'avez plus accès à votre e-mail, écrivez à ${PRIVACY_CONTACT}. Nous répondons dans un délai de 30 jours.`,
       ],
     },
@@ -186,8 +186,8 @@ export const privacyEn: PrivacyContent = {
       items: [
         "Your account: username, email address, phone number, date of birth, city, profile photo and password (stored encrypted, never in plain text).",
         "If you sign in with Google or Facebook: the ID of that account and its email address. If you link Instagram or TikTok to your profile: the ID and username of that account.",
-        "Your use of the service: tracks played and when, recent searches, playlists, likes, downloads, Shorts you post, comments, shares, reports and group listening sessions.",
-        "The camera, the microphone and your photos or videos: only if you film a Short, sing in karaoke or choose a file. AsraPa only receives what you decide to post.",
+        "Your use of the service: tracks played and when, recent searches, playlists, likes, downloads, Vibes you post, comments, shares, reports and group listening sessions.",
+        "The camera, the microphone and your photos or videos: only if you film a Vibe, sing in karaoke or choose a file. AsraPa only receives what you decide to post.",
         "If you accept notifications: an identifier for your phone, so that we can send them.",
         "Your payments: the plan chosen, the amount, the currency and the payment status. For mobile money, the phone number used and the operator's references. Card payments are processed by Stripe: AsraPa does not see or store your card number.",
         "Your notification preferences (notifications, emails, offers).",
@@ -254,7 +254,7 @@ export const privacyEn: PrivacyContent = {
       title: "7. Deleting your account",
       paragraphs: [
         "You can delete your listener account yourself, in the app (Settings, then Delete account) or at asrapa.com/delete-account. You confirm with your password or a code sent by email.",
-        "Erased: your identity, photo, Shorts, comments, likes, playlists, searches and tastes. Kept: payments, for accounting, and plays without your name, to pay the artists. A Google Play subscription must be cancelled in Google Play.",
+        "Erased: your identity, photo, Vibes, comments, likes, playlists, searches and tastes. Kept: payments, for accounting, and plays without your name, to pay the artists. A Google Play subscription must be cancelled in Google Play.",
         `For an artist account, or if you no longer have access to your email, write to ${PRIVACY_CONTACT}. We reply within 30 days.`,
       ],
     },
