@@ -64,7 +64,7 @@ function Invite({
       <a
         href={store}
         aria-label={t.install}
-        className="relative mx-auto block aspect-[9/16] w-full max-w-[13rem] overflow-hidden rounded-3xl bg-gradient-to-br from-[#ff0000] to-[#ff7a00] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:max-w-none"
+        className="relative mx-auto block aspect-[9/16] w-full max-w-[10.5rem] overflow-hidden rounded-3xl bg-gradient-to-br from-[#ff0000] to-[#ff7a00] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:max-w-none"
       >
         {image && invitation ? (
           <img
