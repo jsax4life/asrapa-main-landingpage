@@ -21,7 +21,7 @@ export const Route = createFileRoute("/vibe/$vibeId")({
         "La Janviose n'arrête pas les Good Vibes. Regarde cette Vibe sur AsraPa, la musique 100 % tchadienne.",
       type: "website",
       path: `/vibe/${params.vibeId}`,
-      image: invitation?.vibe?.thumbnailUrl,
+      image: invitation?.vibe?.thumbnailUrl ?? "https://asrapa.com/janviose.jpg",
     }),
   }),
   component: function VibeRoute() {
