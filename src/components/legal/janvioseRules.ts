@@ -12,7 +12,7 @@ export const janvioseFr: PrivacyContent = {
   title: "Règlement de La Janviose",
   updated: "Parrainage par les Vibes",
   intro:
-    "Invitez 10 amis avec vos Vibes et gagnez 1 mois offert. Les 1 000 premiers parrains gagnent. La participation est gratuite, sans achat et sans tirage au sort.",
+    "Invitez 10 amis avec vos Vibes et gagnez 1 mois offert. Les 1 000 premiers parrains gagnent, et chaque ami validé gagne une semaine d'écoute. La participation est gratuite, sans achat et sans tirage au sort.",
   contactLabel: "Une question",
   sections: [
     {
@@ -26,7 +26,7 @@ export const janvioseFr: PrivacyContent = {
       id: "dates",
       title: "2. Dates",
       paragraphs: [
-        "Les dates de début et de fin sont affichées dans l'application : Paramètres, puis La Janviose. L'opération s'arrête plus tôt pour les mois offerts dès que les 1 000 sont gagnés, et pour les gigaoctets dès que les 10 000 Go sont accordés.",
+        "Les dates de début et de fin sont affichées dans l'application : Paramètres, puis La Janviose. L'opération s'arrête plus tôt pour les mois offerts dès que les 1 000 sont gagnés, et pour les semaines offertes dès que les 10 000 sont accordées.",
       ],
     },
     {
@@ -58,10 +58,11 @@ export const janvioseFr: PrivacyContent = {
       ],
     },
     {
-      id: "moov",
+      id: "ami",
       title: "6. Ce que reçoit l'ami",
       paragraphs: [
-        "Chaque ami validé avec un numéro Moov Africa Tchad peut recevoir 1 Go d'Internet, valable 24 heures, s'il accepte que son numéro soit donné à Moov Africa. Le gigaoctet est envoyé par Moov Africa, dans la limite de 10 000 Go. Sans cet accord, ou avec un autre opérateur, l'ami est validé de la même façon, mais ne reçoit pas de gigaoctet.",
+        "Chaque ami validé gagne une semaine d'abonnement, quel que soit son opérateur : la formule Jeunes s'il a moins de 26 ans, la formule Premium à partir de 26 ans. Une seule semaine par personne, dans la limite de 10 000 semaines, dans l'ordre des validations enregistrées par AsraPa.",
+        "La semaine suit les mêmes règles que le mois du parrain : elle est gardée en réserve tant que l'application est gratuite pour tous, puis elle commence toute seule. Il n'y a aucun code à taper. Elle ne se renouvelle pas, ne donne lieu à aucun paiement et ne peut être ni vendue, ni échangée, ni remplacée par de l'argent.",
       ],
     },
     {
@@ -87,7 +88,7 @@ export const janvioseFr: PrivacyContent = {
       id: "donnees",
       title: "9. Vos données",
       paragraphs: [
-        "Pour La Janviose, AsraPa enregistre le numéro vérifié, une empreinte de l'installation du téléphone et l'adresse Internet, pour empêcher les doubles participations. Le numéro n'est donné à Moov Africa qu'avec votre accord, et seulement pour l'envoi du gigaoctet. AsraPa efface le numéro enregistré pour La Janviose 60 jours après la fin de l'opération, ou dès que le compte est supprimé. Une empreinte de ce numéro est gardée, sans le numéro lui-même, pour ne pas compter deux fois la même personne.",
+        "Pour La Janviose, AsraPa vérifie votre numéro avec un code, envoyé par un service de messagerie. AsraPa enregistre ensuite une empreinte de ce numéro, sans le numéro lui-même, une empreinte de l'installation du téléphone et l'adresse Internet, pour empêcher les doubles participations. Votre numéro n'est ni vendu, ni donné à un opérateur. L'adresse Internet et les numéros jamais confirmés sont effacés 60 jours après la fin de l'opération, ou dès que le compte est supprimé. Les empreintes du numéro et du téléphone sont gardées pour ne pas compter deux fois la même personne.",
         `Pour vos droits, lisez la politique de confidentialité : asrapa.com/confidentialite, ou écrivez à ${PRIVACY_CONTACT}.`,
       ],
     },
@@ -95,7 +96,7 @@ export const janvioseFr: PrivacyContent = {
       id: "changements",
       title: "10. Arrêt ou changement",
       paragraphs: [
-        "AsraPa peut arrêter l'opération en cas de fraude importante ou de problème technique. Les mois déjà gagnés restent acquis.",
+        "AsraPa peut arrêter l'opération en cas de fraude importante ou de problème technique. Les mois et les semaines déjà gagnés restent acquis.",
       ],
     },
   ],
@@ -112,7 +113,7 @@ export const janvioseEn: PrivacyContent = {
   title: "La Janviose rules",
   updated: "Referral through Vibes",
   intro:
-    "Invite 10 friends with your Vibes and win 1 free month. The first 1,000 sponsors win. Taking part is free, with no purchase and no draw. The French version prevails.",
+    "Invite 10 friends with your Vibes and win 1 free month. The first 1,000 sponsors win, and each confirmed friend wins a week of listening. Taking part is free, with no purchase and no draw. The French version prevails.",
   contactLabel: "Any question",
   sections: [
     {
@@ -126,7 +127,7 @@ export const janvioseEn: PrivacyContent = {
       id: "dates",
       title: "2. Dates",
       paragraphs: [
-        "Start and end dates are shown in the app: Settings, then La Janviose. The offer ends earlier for free months once all 1,000 are won, and for data once all 10,000 GB are granted.",
+        "Start and end dates are shown in the app: Settings, then La Janviose. The offer ends earlier for free months once all 1,000 are won, and for free weeks once all 10,000 are granted.",
       ],
     },
     {
@@ -158,10 +159,11 @@ export const janvioseEn: PrivacyContent = {
       ],
     },
     {
-      id: "moov",
+      id: "ami",
       title: "6. What the friend gets",
       paragraphs: [
-        "Each confirmed friend with a Moov Africa Chad number can get 1 GB of data, valid for 24 hours, if they agree that their number is given to Moov Africa. Moov Africa sends the data, up to 10,000 GB in total. Without this agreement, or with another operator, the friend still counts but gets no data.",
+        "Each confirmed friend wins a 1-week subscription, whatever their operator: the Jeunes plan under 26, the Premium plan from 26. One week per person, up to 10,000 weeks in total, in the order of confirmations recorded by AsraPa.",
+        "The week follows the same rules as the sponsor's month: it is kept while the app is free for everyone, then starts by itself. There is no code to type. It does not renew, never leads to a payment, and cannot be sold, exchanged or replaced by money.",
       ],
     },
     {
@@ -187,7 +189,7 @@ export const janvioseEn: PrivacyContent = {
       id: "data",
       title: "9. Your data",
       paragraphs: [
-        "For La Janviose, AsraPa records the verified number, a fingerprint of the app installation and the Internet address, to prevent double entries. The number is given to Moov Africa only with your agreement, and only to send the data. AsraPa erases the number recorded for La Janviose 60 days after the offer ends, or as soon as the account is deleted. A fingerprint of that number is kept, without the number itself, so the same person is not counted twice.",
+        "For La Janviose, AsraPa checks your number with a code sent by a messaging service. AsraPa then records a fingerprint of that number, without the number itself, a fingerprint of the app installation and the Internet address, to prevent double entries. Your number is never sold or given to an operator. The Internet address and numbers never confirmed are erased 60 days after the offer ends, or as soon as the account is deleted. The fingerprints of the number and phone are kept so the same person is not counted twice.",
         `For your rights, read the privacy policy: asrapa.com/privacy, or write to ${PRIVACY_CONTACT}.`,
       ],
     },
@@ -195,7 +197,7 @@ export const janvioseEn: PrivacyContent = {
       id: "changes",
       title: "10. Stopping or changing",
       paragraphs: [
-        "AsraPa may stop the offer in case of major fraud or a technical problem. Months already won are kept.",
+        "AsraPa may stop the offer in case of major fraud or a technical problem. Months and weeks already won are kept.",
       ],
     },
   ],

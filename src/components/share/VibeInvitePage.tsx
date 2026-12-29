@@ -14,7 +14,7 @@ const copy = {
     install: "Installer sur Google Play",
     android: "Disponible sur Android pour le moment.",
     alt: (name: string) => `Vibe de ${name}`,
-    data: "Nouveau sur AsraPa avec un numéro Moov ? Tu peux recevoir 1 Go, valable 24 heures, dans la limite des quantités.",
+    gift: "Nouveau sur AsraPa ? Vérifie ton numéro, aime cette Vibe et gagne une semaine d'écoute, dans la limite de 10 000 semaines.",
     rules: "Voir le règlement",
     rulesPath: "/janviose",
   },
@@ -26,7 +26,7 @@ const copy = {
     install: "Get it on Google Play",
     android: "Available on Android for now.",
     alt: (name: string) => `Vibe by ${name}`,
-    data: "New to AsraPa with a Moov number? You can get 1 GB, valid for 24 hours, while supplies last.",
+    gift: "New to AsraPa? Verify your number, like this Vibe and win a week of listening, up to 10,000 weeks in total.",
     rules: "Read the rules",
     rulesPath: "/janviose-rules",
   },
@@ -99,7 +99,7 @@ function Invite({
           <div className="mt-8 border-t border-border/70 pt-6">
             <p className="font-display text-lg font-bold">{t.slogan}</p>
             <p className="mt-2 max-w-prose text-sm leading-relaxed text-muted-foreground">
-              {t.data}{" "}
+              {t.gift}{" "}
               <a href={t.rulesPath} className="text-foreground underline hover:text-primary">
                 {t.rules}
               </a>
