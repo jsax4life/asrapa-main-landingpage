@@ -75,6 +75,7 @@ export const janvioseFr: PrivacyContent = {
       ],
       paragraphs: [
         "En cas de doute sérieux, AsraPa peut suspendre une participation après une vérification. La personne peut demander des explications et contester à l'adresse ci-dessus.",
+        "Il est interdit de :",
       ],
     },
     {
@@ -170,12 +171,13 @@ export const janvioseEn: PrivacyContent = {
       id: "fraud",
       title: "7. What is not allowed",
       items: [
-        "inviting yourself, creating several accounts, or using the same phone or number more than once;",
-        "buying friends, using bots or sending bulk messages;",
-        "publishing a Vibe that breaks AsraPa's rules.",
+        "invite yourself, create several accounts, or use the same phone or number more than once;",
+        "buy friends, use bots or send bulk messages;",
+        "publish a Vibe that breaks AsraPa's rules.",
       ],
       paragraphs: [
         "In case of serious doubt, AsraPa may suspend a participation after a check. The person can ask for an explanation and dispute it at the address above.",
+        "It is not allowed to:",
       ],
     },
     {
