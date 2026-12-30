@@ -20,6 +20,9 @@ const content = {
     kept: "Vos paiements, pour la comptabilité, et vos écoutes sans votre nom, pour payer les artistes.",
     playTitle: "Abonnement Google Play",
     play: "Il s'arrête dans l'application Google Play : Paiements et abonnements, puis Abonnements. Un abonnement payé par carte sur AsraPa est arrêté automatiquement.",
+    artistTitle: "Vous êtes artiste",
+    artist:
+      "Dans l'application AsraPa Artist, ouvrez la page Aide, puis « Supprimer mon compte ». L'équipe AsraPa vérifie la demande et vos gains en attente, puis supprime le compte.",
     email: "Adresse e-mail de votre compte",
     send: "Recevoir un code",
     sent: "Si un compte existe avec cette adresse, un code à 6 chiffres vient d'être envoyé. Il est valable 15 minutes.",
@@ -32,7 +35,7 @@ const content = {
     wait: "Trop de demandes. Réessayez dans une heure.",
     failed:
       "La demande n'a pas abouti. Votre compte n'a pas été supprimé. Réessayez dans quelques minutes.",
-    help: "Vous n'avez plus accès à cet e-mail, ou vous êtes artiste ? Écrivez à",
+    help: "Vous n'avez plus accès à cet e-mail ? Écrivez à",
   },
   en: {
     otherPath: "/supprimer-mon-compte",
@@ -50,6 +53,9 @@ const content = {
     kept: "Your payments, for accounting, and your plays without your name, to pay the artists.",
     playTitle: "Google Play subscription",
     play: "It must be cancelled in the Google Play app: Payments & subscriptions, then Subscriptions. A subscription paid by card on AsraPa is cancelled automatically.",
+    artistTitle: "You are an artist",
+    artist:
+      "In the AsraPa Artist app, open the Help page, then “Delete my account”. The AsraPa team checks the request and your pending earnings, then deletes the account.",
     email: "Your account's email address",
     send: "Get a code",
     sent: "If an account exists for this address, a 6-digit code was just sent. It is valid for 15 minutes.",
@@ -62,7 +68,7 @@ const content = {
     wait: "Too many requests. Try again in an hour.",
     failed:
       "The request did not go through. Your account was not deleted. Try again in a few minutes.",
-    help: "No longer have access to this email, or are you an artist? Write to",
+    help: "No longer have access to this email? Write to",
   },
 } as const;
 
@@ -141,6 +147,7 @@ export function DeleteAccountPage({ lang }: { lang: "fr" | "en" }) {
               [t.erasedTitle, t.erased],
               [t.keptTitle, t.kept],
               [t.playTitle, t.play],
+              [t.artistTitle, t.artist],
             ] as const
           ).map(([title, text]) => (
             <div key={title}>
