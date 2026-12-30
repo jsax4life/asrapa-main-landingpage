@@ -12,7 +12,7 @@ const content = {
     home: "Retour à l'accueil",
     title: "Supprimer mon compte AsraPa",
     intro:
-      "Cette page est pour les auditeurs. La suppression est définitive : le compte ne pourra pas être récupéré. Vous pouvez aussi le faire dans l'application : Paramètres, puis Supprimer le compte.",
+      "Auditeurs : la suppression se fait ici, ou dans l'application : Paramètres, puis Supprimer le compte. Artistes : suivez les étapes « Vous êtes artiste ». La suppression est définitive : le compte ne pourra pas être récupéré.",
     erasedTitle: "Ce qui est effacé",
     erased:
       "Votre nom, votre e-mail, votre téléphone, votre photo, votre ville, vos Vibes, vos commentaires, vos mentions J'aime, vos playlists et vos goûts.",
@@ -22,7 +22,13 @@ const content = {
     play: "Il s'arrête dans l'application Google Play : Paiements et abonnements, puis Abonnements. Un abonnement payé par carte sur AsraPa est arrêté automatiquement.",
     artistTitle: "Vous êtes artiste",
     artist:
-      "Dans l'application AsraPa Artist, ouvrez la page Aide, puis « Supprimer mon compte ». L'équipe AsraPa vérifie la demande et vos gains en attente, puis supprime le compte.",
+      "Dans l'application AsraPa Artist, ouvrez la page Aide, puis « Supprimer mon compte ». Vous n'avez plus l'application ? Écrivez-nous depuis l'e-mail de votre compte, à l'adresse en bas de cette page. L'équipe AsraPa vérifie la demande et vos gains en attente, puis supprime le compte.",
+    artistErasedTitle: "Artiste : ce qui est effacé",
+    artistErased:
+      "Votre profil (nom, e-mail, téléphone, photo, biographie), votre abonnement artiste, vos Vibes, vos titres, vos albums et vos podcasts. Ils ne sont plus sur AsraPa.",
+    artistKeptTitle: "Artiste : ce qui est gardé",
+    artistKept:
+      "Vos paiements et vos versements, pour la comptabilité, et une trace de la suppression avec votre nom de scène et votre e-mail.",
     email: "Adresse e-mail de votre compte",
     send: "Recevoir un code",
     sent: "Si un compte existe avec cette adresse, un code à 6 chiffres vient d'être envoyé. Il est valable 15 minutes.",
@@ -45,7 +51,7 @@ const content = {
     home: "Back to home",
     title: "Delete my AsraPa account",
     intro:
-      "This page is for listeners. Deletion is final: the account cannot be recovered. You can also do it in the app: Settings, then Delete account.",
+      "Listeners: delete your account here, or in the app: Settings, then Delete account. Artists: follow the steps under “You are an artist”. Deletion is final: the account cannot be recovered.",
     erasedTitle: "What is erased",
     erased:
       "Your name, email, phone number, photo, city, Vibes, comments, likes, playlists and tastes.",
@@ -55,7 +61,13 @@ const content = {
     play: "It must be cancelled in the Google Play app: Payments & subscriptions, then Subscriptions. A subscription paid by card on AsraPa is cancelled automatically.",
     artistTitle: "You are an artist",
     artist:
-      "In the AsraPa Artist app, open the Help page, then “Delete my account”. The AsraPa team checks the request and your pending earnings, then deletes the account.",
+      "In the AsraPa Artist app, open the Help page, then “Delete my account”. No longer have the app? Write to us from your account's email, at the address at the bottom of this page. The AsraPa team checks the request and your pending earnings, then deletes the account.",
+    artistErasedTitle: "Artist: what is erased",
+    artistErased:
+      "Your profile (name, email, phone, photo, biography), your artist subscription, your Vibes, your songs, your albums and your podcasts. They are no longer on AsraPa.",
+    artistKeptTitle: "Artist: what is kept",
+    artistKept:
+      "Your payments and payouts, for accounting, and a record of the deletion with your stage name and email.",
     email: "Your account's email address",
     send: "Get a code",
     sent: "If an account exists for this address, a 6-digit code was just sent. It is valid for 15 minutes.",
@@ -148,6 +160,8 @@ export function DeleteAccountPage({ lang }: { lang: "fr" | "en" }) {
               [t.keptTitle, t.kept],
               [t.playTitle, t.play],
               [t.artistTitle, t.artist],
+              [t.artistErasedTitle, t.artistErased],
+              [t.artistKeptTitle, t.artistKept],
             ] as const
           ).map(([title, text]) => (
             <div key={title}>
