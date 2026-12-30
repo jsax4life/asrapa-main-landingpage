@@ -12,7 +12,7 @@ export const janvioseFr: PrivacyContent = {
   title: "Règlement de La Janviose",
   updated: "Parrainage par les Vibes",
   intro:
-    "Invitez 10 amis avec vos Vibes et gagnez 1 mois offert. Les 1 000 premiers parrains gagnent, et chaque ami validé gagne une semaine d'écoute. La participation est gratuite, sans achat et sans tirage au sort.",
+    "Invitez 10 amis avec vos Vibes et gagnez 1 mois offert et le badge AsraPa. Les 1 000 premiers parrains gagnent, et chaque ami validé gagne une semaine d'écoute. La participation est gratuite, sans achat et sans tirage au sort.",
   contactLabel: "Une question",
   sections: [
     {
@@ -54,7 +54,8 @@ export const janvioseFr: PrivacyContent = {
       paragraphs: [
         "Au 10e ami validé, le parrain gagne 1 mois d'abonnement : la formule Jeunes s'il a moins de 26 ans, la formule Premium à partir de 26 ans. Une seule récompense par personne. L'ordre des validations enregistrées par AsraPa décide des 1 000 gagnants.",
         "Tant que l'application est gratuite pour tous, le mois est gardé en réserve. Il commence tout seul quand l'abonnement devient obligatoire, ou à la fin de l'abonnement déjà en cours. Il n'y a aucun code à taper. Il ne se renouvelle pas et ne donne lieu à aucun paiement.",
-        "Le mois offert ne peut être ni vendu, ni échangé, ni remplacé par de l'argent.",
+        "Avec son mois, le parrain gagne aussi le badge AsraPa à côté de son nom, dès la validation du 10e ami. Il le garde, sauf en cas de fraude ou de compte bloqué. S'il change de nom, AsraPa doit le revérifier.",
+        "Le mois offert et le badge ne peuvent être ni vendus, ni échangés, ni remplacés par de l'argent.",
       ],
     },
     {
@@ -114,7 +115,7 @@ export const janvioseEn: PrivacyContent = {
   title: "La Janviose rules",
   updated: "Referral through Vibes",
   intro:
-    "Invite 10 friends with your Vibes and win 1 free month. The first 1,000 sponsors win, and each confirmed friend wins a week of listening. Taking part is free, with no purchase and no draw. The French version prevails.",
+    "Invite 10 friends with your Vibes and win 1 free month and the AsraPa badge. The first 1,000 sponsors win, and each confirmed friend wins a week of listening. Taking part is free, with no purchase and no draw. The French version prevails.",
   contactLabel: "Any question",
   sections: [
     {
@@ -156,7 +157,8 @@ export const janvioseEn: PrivacyContent = {
       paragraphs: [
         "At the 10th confirmed friend, the sponsor wins a 1-month subscription: the Jeunes plan under 26, the Premium plan from 26. One reward per person. The order of confirmations recorded by AsraPa decides the 1,000 winners.",
         "While the app is free for everyone, the month is kept. It starts by itself when subscriptions become required, or when a current subscription ends. There is no code to type. It does not renew and never leads to a payment.",
-        "The free month cannot be sold, exchanged or replaced by money.",
+        "With the month, the sponsor also wins the AsraPa badge next to their name, as soon as the 10th friend is confirmed. They keep it unless there is fraud or the account is blocked. After a name change, AsraPa must check it again.",
+        "The free month and the badge cannot be sold, exchanged or replaced by money.",
       ],
     },
     {
