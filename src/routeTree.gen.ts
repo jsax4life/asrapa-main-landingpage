@@ -12,12 +12,15 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
+import { Route as JanvioseRouteImport } from './routes/janviose'
+import { Route as JanvioseRulesRouteImport } from './routes/janviose-rules'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SupprimerMonCompteRouteImport } from './routes/supprimer-mon-compte'
 import { Route as AlbumAlbumIdRouteImport } from './routes/album.$albumId'
 import { Route as ArtistArtistIdRouteImport } from './routes/artist.$artistId'
 import { Route as PlaylistPlaylistIdRouteImport } from './routes/playlist.$playlistId'
 import { Route as SongSongIdRouteImport } from './routes/song.$songId'
+import { Route as VibeVibeIdRouteImport } from './routes/vibe.$vibeId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -32,6 +35,16 @@ const ConfidentialiteRoute = ConfidentialiteRouteImport.update({
 const DeleteAccountRoute = DeleteAccountRouteImport.update({
   id: '/delete-account',
   path: '/delete-account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JanvioseRoute = JanvioseRouteImport.update({
+  id: '/janviose',
+  path: '/janviose',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JanvioseRulesRoute = JanvioseRulesRouteImport.update({
+  id: '/janviose-rules',
+  path: '/janviose-rules',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyRoute = PrivacyRouteImport.update({
@@ -64,40 +77,54 @@ const SongSongIdRoute = SongSongIdRouteImport.update({
   path: '/song/$songId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VibeVibeIdRoute = VibeVibeIdRouteImport.update({
+  id: '/vibe/$vibeId',
+  path: '/vibe/$vibeId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/janviose': typeof JanvioseRoute
+  '/janviose-rules': typeof JanvioseRulesRoute
   '/privacy': typeof PrivacyRoute
   '/supprimer-mon-compte': typeof SupprimerMonCompteRoute
   '/album/$albumId': typeof AlbumAlbumIdRoute
   '/artist/$artistId': typeof ArtistArtistIdRoute
   '/playlist/$playlistId': typeof PlaylistPlaylistIdRoute
   '/song/$songId': typeof SongSongIdRoute
+  '/vibe/$vibeId': typeof VibeVibeIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/janviose': typeof JanvioseRoute
+  '/janviose-rules': typeof JanvioseRulesRoute
   '/privacy': typeof PrivacyRoute
   '/supprimer-mon-compte': typeof SupprimerMonCompteRoute
   '/album/$albumId': typeof AlbumAlbumIdRoute
   '/artist/$artistId': typeof ArtistArtistIdRoute
   '/playlist/$playlistId': typeof PlaylistPlaylistIdRoute
   '/song/$songId': typeof SongSongIdRoute
+  '/vibe/$vibeId': typeof VibeVibeIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/janviose': typeof JanvioseRoute
+  '/janviose-rules': typeof JanvioseRulesRoute
   '/privacy': typeof PrivacyRoute
   '/supprimer-mon-compte': typeof SupprimerMonCompteRoute
   '/album/$albumId': typeof AlbumAlbumIdRoute
   '/artist/$artistId': typeof ArtistArtistIdRoute
   '/playlist/$playlistId': typeof PlaylistPlaylistIdRoute
   '/song/$songId': typeof SongSongIdRoute
+  '/vibe/$vibeId': typeof VibeVibeIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -105,46 +132,58 @@ export interface FileRouteTypes {
     | '/'
     | '/confidentialite'
     | '/delete-account'
+    | '/janviose'
+    | '/janviose-rules'
     | '/privacy'
     | '/supprimer-mon-compte'
     | '/album/$albumId'
     | '/artist/$artistId'
     | '/playlist/$playlistId'
     | '/song/$songId'
+    | '/vibe/$vibeId'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/confidentialite'
     | '/delete-account'
+    | '/janviose'
+    | '/janviose-rules'
     | '/privacy'
     | '/supprimer-mon-compte'
     | '/album/$albumId'
     | '/artist/$artistId'
     | '/playlist/$playlistId'
     | '/song/$songId'
+    | '/vibe/$vibeId'
   id:
     | '__root__'
     | '/'
     | '/confidentialite'
     | '/delete-account'
+    | '/janviose'
+    | '/janviose-rules'
     | '/privacy'
     | '/supprimer-mon-compte'
     | '/album/$albumId'
     | '/artist/$artistId'
     | '/playlist/$playlistId'
     | '/song/$songId'
+    | '/vibe/$vibeId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ConfidentialiteRoute: typeof ConfidentialiteRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
+  JanvioseRoute: typeof JanvioseRoute
+  JanvioseRulesRoute: typeof JanvioseRulesRoute
   PrivacyRoute: typeof PrivacyRoute
   SupprimerMonCompteRoute: typeof SupprimerMonCompteRoute
   AlbumAlbumIdRoute: typeof AlbumAlbumIdRoute
   ArtistArtistIdRoute: typeof ArtistArtistIdRoute
   PlaylistPlaylistIdRoute: typeof PlaylistPlaylistIdRoute
   SongSongIdRoute: typeof SongSongIdRoute
+  VibeVibeIdRoute: typeof VibeVibeIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -168,6 +207,20 @@ declare module '@tanstack/react-router' {
       path: '/delete-account'
       fullPath: '/delete-account'
       preLoaderRoute: typeof DeleteAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/janviose': {
+      id: '/janviose'
+      path: '/janviose'
+      fullPath: '/janviose'
+      preLoaderRoute: typeof JanvioseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/janviose-rules': {
+      id: '/janviose-rules'
+      path: '/janviose-rules'
+      fullPath: '/janviose-rules'
+      preLoaderRoute: typeof JanvioseRulesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -212,6 +265,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SongSongIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/vibe/$vibeId': {
+      id: '/vibe/$vibeId'
+      path: '/vibe/$vibeId'
+      fullPath: '/vibe/$vibeId'
+      preLoaderRoute: typeof VibeVibeIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -219,12 +279,15 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ConfidentialiteRoute: ConfidentialiteRoute,
   DeleteAccountRoute: DeleteAccountRoute,
+  JanvioseRoute: JanvioseRoute,
+  JanvioseRulesRoute: JanvioseRulesRoute,
   PrivacyRoute: PrivacyRoute,
   SupprimerMonCompteRoute: SupprimerMonCompteRoute,
   AlbumAlbumIdRoute: AlbumAlbumIdRoute,
   ArtistArtistIdRoute: ArtistArtistIdRoute,
   PlaylistPlaylistIdRoute: PlaylistPlaylistIdRoute,
   SongSongIdRoute: SongSongIdRoute,
+  VibeVibeIdRoute: VibeVibeIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
